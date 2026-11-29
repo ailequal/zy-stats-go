@@ -3,7 +3,7 @@
 # Build: cross-compile the static Go binary on the build platform.
 # =================================================================
 # golang:1.27-alpine (Go 1.27.2), multi-arch index digest pinned on 2026-10-11.
-FROM --platform=$BUILDPLATFORM golang:1.27-alpine@sha256:f92b6ef800e499660581efdabdf25d9d817a9d124eaf900924f0504e7e27e12d AS build
+FROM --platform=$BUILDPLATFORM golang:1.27-alpine@sha256:70bd7ddea8b6cbe5d6943cde279d6b67feb10cc924fb9100d1d8757c1575b280 AS build
 
 WORKDIR /src
 ENV CGO_ENABLED=0
