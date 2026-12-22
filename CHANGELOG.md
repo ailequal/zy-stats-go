@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-12-22
+
+### Changed
+
+- Building from source requires Go 1.27.5 or later.
+
+### Fixed
+
+- Release archives are built with Go 1.27.5 instead of Go 1.27.4.
+
 ## [1.0.1] - 2026-12-22
 
 ### Changed
@@ -37,6 +47,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Docker setup: a distroless production image running as a non-root user, and a development container that runs from source.
 - Fake FWA505 router for tests and manual end-to-end runs (`just fakemodem`).
 
-[unreleased]: https://github.com/ailequal/zy-stats-go/compare/v1.0.1...HEAD
+[unreleased]: https://github.com/ailequal/zy-stats-go/compare/v1.0.2...HEAD
+[1.0.2]: https://github.com/ailequal/zy-stats-go/releases/tag/v1.0.2
 [1.0.1]: https://github.com/ailequal/zy-stats-go/releases/tag/v1.0.1
 [1.0.0]: https://github.com/ailequal/zy-stats-go/releases/tag/v1.0.0
