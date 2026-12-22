@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-22
+
+### Changed
+
+- Docker images build on the current `golang:1.27-alpine` (Go 1.27.5) and `distroless/static-debian13:nonroot` base images.
+- The release workflow uses `actions/setup-go` v7.1.0, `actions/upload-artifact` v7.0.2, `actions/download-artifact` v8.0.2 and `just` 1.60.0.
+- `just lint-docker` runs golangci-lint v2.16.0.
+
+### Removed
+
+- Dependabot configuration that opened weekly dependency update pull requests.
+
 ## [1.0.0] - 2026-10-11
 
 ### Added
@@ -25,5 +37,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Docker setup: a distroless production image running as a non-root user, and a development container that runs from source.
 - Fake FWA505 router for tests and manual end-to-end runs (`just fakemodem`).
 
-[unreleased]: https://github.com/ailequal/zy-stats-go/compare/v1.0.0...HEAD
+[unreleased]: https://github.com/ailequal/zy-stats-go/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/ailequal/zy-stats-go/releases/tag/v1.0.1
 [1.0.0]: https://github.com/ailequal/zy-stats-go/releases/tag/v1.0.0

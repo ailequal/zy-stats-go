@@ -13,7 +13,7 @@ ldflags := "-s -w -X main.version=" + version + " -X main.buildDate=" + build_da
 
 # golangci-lint release used by lint-docker; it must be built with Go 1.27 or later.
 
-golangci_lint_version := "v2.14.0"
+golangci_lint_version := "v2.16.0"
 
 # Docker Compose with the production override.
 
